@@ -14,6 +14,11 @@ const config = defineConfig({
     tanstackStart(),
     viteReact(),
   ],
+  server: {
+    port: 3000,
+    allowedHosts: true,
+    host: "0.0.0.0"
+  },
 })
 
 export default config
